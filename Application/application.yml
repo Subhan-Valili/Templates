@@ -1,0 +1,9 @@
+spring:
+  profiles:
+    include:
+      - db
+      - swagger
+
+
+server:
+  port: 9898

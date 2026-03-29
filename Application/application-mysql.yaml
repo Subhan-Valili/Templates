@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    # localhost və 3306 standartdır, 'bazanin_adi' hissəsini öz bazana görə dəyiş
+    url: jdbc:mysql://localhost:3306/bazanin_adi
+    # Giriş məlumatları
+    username: ****
+    password: ****
+    
+    # MySQL üçün driver sinfi
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    # Konsolda SQL sorğularını görmək üçün
+    show-sql: true
+    
+    hibernate:
+      # ddl-auto: update (bazanı qoruyur), create (hər dəfə silib yenidən yaradır)
+      ddl-auto: update
+    
+    properties:
+      hibernate:
+        # MySQL üçün dialekt (Versiyaya uyğun olaraq avtomatik seçilir, amma qeyd etmək olar)
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true

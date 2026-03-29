@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    # Əgər sistemdə DB_URL tapılmazsa, localhost-a qoşulacaq
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:my_database}
+    
+    # Giriş məlumatları
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:pass123}
+    
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update # ${HIBERNATE_DDL:update}
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true

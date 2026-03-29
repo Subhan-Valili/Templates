@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    # Verilənlər bazasının ünvanı (localhost və portu özünə görə dəyiş)
+    url: jdbc:postgresql://localhost:5432/bazanin_adi
+    
+    # Giriş məlumatları
+    username: postgres_istifadeci_adi
+    password: senin_parolun
+    
+    # Driver sinfi (adətən Spring Boot bunu avtomatik tapır)
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    # Hibernate-in SQL sorğularını konsolda göstərməsi üçün
+    show-sql: true
+    
+    hibernate:
+      # ddl-auto: update (bazanı saxlayır), create (hər dəfə sıfırlayır)
+      ddl-auto: update
+    
+    properties:
+      hibernate:
+        # PostgreSQL üçün dialekt
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true

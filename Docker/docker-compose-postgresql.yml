@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:17
+    container_name: ingress_db --> container_ad
+    restart: always
+    environment:
+      POSTGRES_USER: test --> user_name
+      POSTGRES_PASSWORD: test --> user_password
+      POSTGRES_DB: test --> DB_name
+    ports:
+      - "1111:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
