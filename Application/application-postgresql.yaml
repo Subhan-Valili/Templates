@@ -11,6 +11,8 @@ spring:
     driver-class-name: org.postgresql.Driver
 
   jpa:
+    open-in-view: false  # --> controllerdeki @Transactionu legv edir!
+
     # Hibernate-in SQL sorğularını konsolda göstərməsi üçün
     show-sql: true
     
@@ -23,3 +25,4 @@ spring:
         # PostgreSQL üçün dialekt
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
+      

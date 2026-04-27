@@ -1,0 +1,2 @@
+1. MethodArgumentNotValidException --> Validation 
+2. HttpRequestMethodNotSupportedException --> Post evezi Get Etmek.
